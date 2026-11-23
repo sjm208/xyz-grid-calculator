@@ -13,14 +13,19 @@ When imaging oversized archival materials (like maps, manuscripts, and large fol
 
 ## 🚀 Features
 
-* **Zero-Dependency:** Runs entirely locally in the browser. No installation, build steps, or external servers required. Perfect for isolated lab environments.
-* **Camera Sensor Presets:** Built-in exact pixel dimensions for high-end digital backs:
+* **Zero-Dependency:** A single 32 KB HTML file. Runs entirely in the browser with no installation, build steps, or network access, so it works in isolated lab environments.
+* **Four Clear Steps:** Camera, Resolution, Object size and Overlap, each with a one-line explanation of what it changes.
+* **Camera Sensor Presets:** Built-in exact pixel dimensions for high-end digital backs, plus any custom sensor:
   * Phase One IQ4 150MP (14,204 × 10,652)
   * Phase One IQ3 100MP (11,608 × 8,708)
   * Sony 60MP (9,504 × 6,336)
-* **Real-Time Calculation:** Instantly translates target PPI into Pixels-per-Centimeter (PPC) and physical FOV.
-* **Step Distance Logic:** Calculates the exact physical distance the camera must travel between shots based on your required overlap percentage.
-* **Visual Grid Blueprint:** Provides an immediate visual representation of the capture array and outputs the precise number of columns, rows, and total shots required for the capture sequence.
+* **Landscape or Portrait:** Choose the camera orientation on the table. The calculator tells you when turning the camera would need fewer photos.
+* **Table-Ready Answer:** Total photos, columns, rows, and the X and Y move between photos (in cm and mm), ready to enter into your table controller.
+* **Visual Preview:** The object, every photo frame and the overlaps (darker where more photos overlap), numbered in shooting order. Hover or tap a photo to see the table position for it.
+* **Copy and Print:** Copy the whole plan as text, or print it for the capture log.
+* **Details at a Glance:** Area per photo, overlap in cm, total table travel, area photographed beyond the object, and the stitched image size.
+* **Worked Maths:** "How it's calculated" shows each formula with your current numbers.
+* **Remembers Your Settings:** Your last settings are kept in the browser.
 
 ## 🧮 How It Works (The Math)
 
@@ -33,12 +38,12 @@ The calculator uses standard digitization formulas to guarantee edge-to-edge cov
 
 ## 🛠 Usage
 
-1. Clone this repository or download the source code.
-2. Open the `.html` file in any modern web browser (Chrome, Firefox, Safari, Edge).
-3. Select your camera sensor.
-4. Input your target PPI and the physical dimensions of the object in centimeters.
-5. Adjust the overlap percentage to fit your stitching tolerance (typically 20-30% for PTGui).
-6. Program your automated XYZ table controller with the resulting Step Distances and Grid Array (Columns × Rows).
+1. Open the [live tool](https://sjm208.github.io/xyz-grid-calculator/index.html), or download `index.html` and open it in any modern browser (Chrome, Firefox, Safari, Edge).
+2. **Camera:** select your camera sensor (or enter a custom one) and its orientation on the table.
+3. **Resolution:** pick or type your target PPI.
+4. **Object size:** enter the object's width and height in centimetres.
+5. **Overlap:** set the overlap to suit your stitching (typically 20–30% for PTGui).
+6. Enter the resulting columns, rows and X/Y moves into your XYZ table controller. Use **Copy plan** to keep a record.
 
 ## 📄 License
 
